@@ -81,6 +81,23 @@
     "cita": "Romanos 10, 9-18",
     "app": "Romanos 10,9-18"
    },
+   "salmo": {
+    "cita": "Salmo 18",
+    "app": "Salmos 19",
+    "ver": "Salmo 19 (18)"
+   },
+   "santos": "San Andrés, apóstol",
+   "fuente": "misal.mx"
+  },
+  "2026-12-01": {
+   "evangelio": {
+    "cita": "Lucas 10, 21-24",
+    "app": "Lucas 10,21-24"
+   },
+   "primera": {
+    "cita": "Isaías 11, 1-10",
+    "app": "Isaías 11,1-10"
+   },
    "fuente": "vaticannews.va"
   }
  }
