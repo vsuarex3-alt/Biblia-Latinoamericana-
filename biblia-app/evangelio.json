@@ -98,6 +98,23 @@
     "cita": "Isaías 11, 1-10",
     "app": "Isaías 11,1-10"
    },
+   "salmo": {
+    "cita": "Salmo 71",
+    "app": "Salmos 72",
+    "ver": "Salmo 72 (71)"
+   },
+   "santos": "San Eloy, San Nahúm & San Casiano de Tánger",
+   "fuente": "misal.mx"
+  },
+  "2026-12-02": {
+   "evangelio": {
+    "cita": "Mateo 15, 29-37",
+    "app": "Mateo 15,29-37"
+   },
+   "primera": {
+    "cita": "Isaías 25, 6-10",
+    "app": "Isaías 25,6-10"
+   },
    "fuente": "vaticannews.va"
   }
  }
