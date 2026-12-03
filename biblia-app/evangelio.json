@@ -115,6 +115,23 @@
     "cita": "Isaías 25, 6-10",
     "app": "Isaías 25,6-10"
    },
+   "salmo": {
+    "cita": "Salmo 22",
+    "app": "Salmos 23",
+    "ver": "Salmo 23 (22)"
+   },
+   "santos": "San Francisco Javier, San Birino de Dorchester & San Sofonías",
+   "fuente": "misal.mx"
+  },
+  "2026-12-03": {
+   "evangelio": {
+    "cita": "Mateo 7, 21. 24-27",
+    "app": "Mateo 7,21; Mateo 7,24-27"
+   },
+   "primera": {
+    "cita": "Isaías 26, 1-6",
+    "app": "Isaías 26,1-6"
+   },
    "fuente": "vaticannews.va"
   }
  }
