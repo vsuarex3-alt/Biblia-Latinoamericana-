@@ -133,6 +133,34 @@
     "app": "Isaías 26,1-6"
    },
    "fuente": "vaticannews.va"
+  },
+  "2026-12-04": {
+   "evangelio": {
+    "cita": "Mateo 9, 27-31",
+    "app": "Mateo 9,27-31"
+   },
+   "primera": {
+    "cita": "Isaías 29, 17-24",
+    "app": "Isaías 29,17-24"
+   },
+   "salmo": {
+    "cita": "Salmo 26",
+    "app": "Salmos 27",
+    "ver": "Salmo 27 (26)"
+   },
+   "santos": "San Juan Calabria, San Nicolás de Bari & San Ambrosio de Milán",
+   "fuente": "misal.mx"
+  },
+  "2026-12-05": {
+   "evangelio": {
+    "cita": "Mateo 9, 35–10, 1. 6-8",
+    "app": "Mateo 9,35-10,1; Mateo 10,6-8"
+   },
+   "primera": {
+    "cita": "Isaías 30, 19-21. 23-26",
+    "app": "Isaías 30,19-21; Isaías 30,23-26"
+   },
+   "fuente": "vaticannews.va"
   }
  }
 }
