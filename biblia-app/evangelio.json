@@ -153,12 +153,33 @@
   },
   "2026-12-05": {
    "evangelio": {
-    "cita": "Mateo 9, 35–10, 1. 6-8",
+    "cita": "Mateo 9, 35-10, 1. 6-8",
     "app": "Mateo 9,35-10,1; Mateo 10,6-8"
    },
    "primera": {
     "cita": "Isaías 30, 19-21. 23-26",
     "app": "Isaías 30,19-21; Isaías 30,23-26"
+   },
+   "salmo": {
+    "cita": "Salmo 146",
+    "app": "Salmos 147",
+    "ver": "Salmo 147 (146)"
+   },
+   "santos": "San Sabino de Spoleto, San Policarpo de Esmirna & San Eutiquio",
+   "fuente": "misal.mx"
+  },
+  "2026-12-06": {
+   "evangelio": {
+    "cita": "Marcos 1, 1-8",
+    "app": "Marcos 1,1-8"
+   },
+   "primera": {
+    "cita": "Isaías 40, 1-5. 9-11",
+    "app": "Isaías 40,1-5; Isaías 40,9-11"
+   },
+   "segunda": {
+    "cita": "2 Pedro 3, 8-14",
+    "app": "2 Pedro 3,8-14"
    },
    "fuente": "vaticannews.va"
   }
