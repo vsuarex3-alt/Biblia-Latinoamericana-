@@ -188,9 +188,26 @@
     "cita": "Lucas 5, 17-26",
     "app": "Lucas 5,17-26"
    },
+   "salmo": {
+    "cita": "Salmo 84",
+    "app": "Salmos 85",
+    "ver": "Salmo 85 (84)"
+   },
+   "santos": "San Ambrosio de Milán, Santa Fara de Faramoutiers & San Carlos Garnier",
+   "fuente": "misal.mx"
+  },
+  "2026-12-08": {
+   "evangelio": {
+    "cita": "Lucas 1, 26-38",
+    "app": "Lucas 1,26-38"
+   },
    "primera": {
-    "cita": "Isaías 35, 1-10",
-    "app": "Isaías 35,1-10"
+    "cita": "Génesis 3, 9-15. 20",
+    "app": "Génesis 3,9-15; Génesis 3,20"
+   },
+   "segunda": {
+    "cita": "Efesios 1, 3-6. 11-12",
+    "app": "Efesios 1,3-6; Efesios 1,11-12"
    },
    "fuente": "vaticannews.va"
   }
