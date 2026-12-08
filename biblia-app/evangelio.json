@@ -206,8 +206,25 @@
     "app": "Génesis 3,9-15; Génesis 3,20"
    },
    "segunda": {
-    "cita": "Efesios 1, 3-6. 11-12",
+    "cita": "Efesios 1, 3-6.11-12",
     "app": "Efesios 1,3-6; Efesios 1,11-12"
+   },
+   "salmo": {
+    "cita": "Salmo 97",
+    "app": "Salmos 98",
+    "ver": "Salmo 98 (97)"
+   },
+   "santos": "San Eutiquiano, San Macario de Alejandría & San Sofronio de Chipre",
+   "fuente": "misal.mx"
+  },
+  "2026-12-09": {
+   "evangelio": {
+    "cita": "Mateo 11, 28-30",
+    "app": "Mateo 11,28-30"
+   },
+   "primera": {
+    "cita": "Isaías 40, 25-31",
+    "app": "Isaías 40,25-31"
    },
    "fuente": "vaticannews.va"
   }
