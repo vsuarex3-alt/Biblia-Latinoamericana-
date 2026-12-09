@@ -226,6 +226,23 @@
     "cita": "Isaías 40, 25-31",
     "app": "Isaías 40,25-31"
    },
+   "salmo": {
+    "cita": "Salmo 102",
+    "app": "Salmos 103",
+    "ver": "Salmo 103 (102)"
+   },
+   "santos": "San Juan Diego Cuauhtlatoatzin, Santa Leocadia de Toledo, San Siro de Pavía & San Pedro Fourier",
+   "fuente": "misal.mx"
+  },
+  "2026-12-10": {
+   "evangelio": {
+    "cita": "Mateo 11, 11-15",
+    "app": "Mateo 11,11-15"
+   },
+   "primera": {
+    "cita": "Isaías 41, 13-20",
+    "app": "Isaías 41,13-20"
+   },
    "fuente": "vaticannews.va"
   }
  }
