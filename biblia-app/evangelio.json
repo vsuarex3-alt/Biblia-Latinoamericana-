@@ -243,6 +243,23 @@
     "cita": "Isaías 41, 13-20",
     "app": "Isaías 41,13-20"
    },
+   "salmo": {
+    "cita": "Salmo 144",
+    "app": "Salmos 145",
+    "ver": "Salmo 145 (144)"
+   },
+   "santos": "Santa Eulalia de Mérida, San Mauro de Roma & San Gregorio III",
+   "fuente": "misal.mx"
+  },
+  "2026-12-11": {
+   "evangelio": {
+    "cita": "Mateo 11, 16-19",
+    "app": "Mateo 11,16-19"
+   },
+   "primera": {
+    "cita": "Isaías 48, 17-19",
+    "app": "Isaías 48,17-19"
+   },
    "fuente": "vaticannews.va"
   }
  }
