@@ -256,11 +256,13 @@
     "cita": "Mateo 11, 16-19",
     "app": "Mateo 11,16-19"
    },
-   "primera": {
-    "cita": "Isaías 48, 17-19",
-    "app": "Isaías 48,17-19"
+   "salmo": {
+    "cita": "Salmo 1",
+    "app": "Salmos 1",
+    "ver": "Salmo 1"
    },
-   "fuente": "vaticannews.va"
+   "santos": "San Dámaso I, San Daniel Estilita & San Sabino de Piacenza",
+   "fuente": "misal.mx"
   }
  }
 }
