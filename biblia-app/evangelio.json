@@ -263,6 +263,32 @@
    },
    "santos": "San Dámaso I, San Daniel Estilita & San Sabino de Piacenza",
    "fuente": "misal.mx"
+  },
+  "2026-12-12": {
+   "evangelio": {
+    "cita": "Mateo 17, 10-13",
+    "app": "Mateo 17,10-13"
+   },
+   "primera": {
+    "cita": "Eclesiástico (Sirácide) 48, 1-4. 9-11",
+    "app": "Eclesiástico (Sirácide) 48,1-4; Eclesiástico (Sirácide) 48,9-11"
+   },
+   "fuente": "vaticannews.va"
+  },
+  "2026-12-13": {
+   "evangelio": {
+    "cita": "Juan 1, 6-8. 19-28",
+    "app": "Juan 1,6-8; Juan 1,19-28"
+   },
+   "primera": {
+    "cita": "Isaías 61, 1-2. 10-11",
+    "app": "Isaías 61,1-2; Isaías 61,10-11"
+   },
+   "segunda": {
+    "cita": "1 Tesalonicenses 5, 16-24",
+    "app": "1 Tesalonicenses 5,16-24"
+   },
+   "fuente": "vaticannews.va"
   }
  }
 }
