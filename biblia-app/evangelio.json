@@ -299,6 +299,17 @@
     "app": "1 Tesalonicenses 5,16-24"
    },
    "fuente": "vaticannews.va"
+  },
+  "2026-12-14": {
+   "evangelio": {
+    "cita": "Mateo 21, 23-27",
+    "app": "Mateo 21,23-27"
+   },
+   "primera": {
+    "cita": "Números 24, 2-7. 15-17",
+    "app": "Números 24,2-7; Números 24,15-17"
+   },
+   "fuente": "vaticannews.va"
   }
  }
 }
