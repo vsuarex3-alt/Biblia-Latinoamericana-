@@ -266,14 +266,24 @@
   },
   "2026-12-12": {
    "evangelio": {
-    "cita": "Mateo 17, 10-13",
-    "app": "Mateo 17,10-13"
+    "cita": "Lucas 1, 39-48",
+    "app": "Lucas 1,39-48"
    },
    "primera": {
-    "cita": "Eclesiástico (Sirácide) 48, 1-4. 9-11",
-    "app": "Eclesiástico (Sirácide) 48,1-4; Eclesiástico (Sirácide) 48,9-11"
+    "cita": "Isaías 7, 10-14",
+    "app": "Isaías 7,10-14"
    },
-   "fuente": "vaticannews.va"
+   "segunda": {
+    "cita": "Gálatas 4, 4-7",
+    "app": "Gálatas 4,4-7"
+   },
+   "salmo": {
+    "cita": "Salmo 66",
+    "app": "Salmos 67",
+    "ver": "Salmo 67 (66)"
+   },
+   "santos": "San Espiridión de Chipre, San Finiano de Clonard & San Corentino de Quimper",
+   "fuente": "misal.mx"
   },
   "2026-12-13": {
    "evangelio": {
