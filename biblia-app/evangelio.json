@@ -309,6 +309,23 @@
     "cita": "Números 24, 2-7. 15-17",
     "app": "Números 24,2-7; Números 24,15-17"
    },
+   "salmo": {
+    "cita": "Salmo 24",
+    "app": "Salmos 25",
+    "ver": "Salmo 25 (24)"
+   },
+   "santos": "San Juan de la Cruz, Santa María Crucificada de Rosa & San Nicasio de Reims",
+   "fuente": "misal.mx"
+  },
+  "2026-12-15": {
+   "evangelio": {
+    "cita": "Mateo 21, 28-32",
+    "app": "Mateo 21,28-32"
+   },
+   "primera": {
+    "cita": "Sofonías 3, 1-2. 9-13",
+    "app": "Sofonías 3,1-2; Sofonías 3,9-13"
+   },
    "fuente": "vaticannews.va"
   }
  }
