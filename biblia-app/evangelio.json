@@ -326,6 +326,23 @@
     "cita": "Sofonías 3, 1-2. 9-13",
     "app": "Sofonías 3,1-2; Sofonías 3,9-13"
    },
+   "salmo": {
+    "cita": "Salmo 33",
+    "app": "Salmos 34",
+    "ver": "Salmo 34 (33)"
+   },
+   "santos": "San Valeriano de Avensa, San Urbicio & San Maximino de Micy",
+   "fuente": "misal.mx"
+  },
+  "2026-12-16": {
+   "evangelio": {
+    "cita": "Lucas 7, 19-23",
+    "app": "Lucas 7,19-23"
+   },
+   "primera": {
+    "cita": "Isaías 45, 6-8. 18. 21-25",
+    "app": "Isaías 45,6-8; Isaías 45,18; Isaías 45,21-25"
+   },
    "fuente": "vaticannews.va"
   }
  }
