@@ -343,6 +343,23 @@
     "cita": "Isaías 45, 6-8. 18. 21-25",
     "app": "Isaías 45,6-8; Isaías 45,18; Isaías 45,21-25"
    },
+   "salmo": {
+    "cita": "Salmo 84",
+    "app": "Salmos 85",
+    "ver": "Salmo 85 (84)"
+   },
+   "santos": "San Adeón de Decalia, San Valentín de Rávena & Santa María de la Rosa",
+   "fuente": "misal.mx"
+  },
+  "2026-12-17": {
+   "evangelio": {
+    "cita": "Mateo 1, 1-17",
+    "app": "Mateo 1,1-17"
+   },
+   "primera": {
+    "cita": "Génesis 49, 2. 8-10",
+    "app": "Génesis 49,2; Génesis 49,8-10"
+   },
    "fuente": "vaticannews.va"
   }
  }
