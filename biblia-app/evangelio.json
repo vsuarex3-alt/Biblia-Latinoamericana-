@@ -360,6 +360,23 @@
     "cita": "Génesis 49, 2. 8-10",
     "app": "Génesis 49,2; Génesis 49,8-10"
    },
+   "salmo": {
+    "cita": "Salmo 71",
+    "app": "Salmos 72",
+    "ver": "Salmo 72 (71)"
+   },
+   "santos": "San Lázaro de Betania, San Flaviano de Acquapendente & San Juan de Mata",
+   "fuente": "misal.mx"
+  },
+  "2026-12-18": {
+   "evangelio": {
+    "cita": "Mateo 1, 18-24",
+    "app": "Mateo 1,18-24"
+   },
+   "primera": {
+    "cita": "Jeremías 23, 5-8",
+    "app": "Jeremías 23,5-8"
+   },
    "fuente": "vaticannews.va"
   }
  }
