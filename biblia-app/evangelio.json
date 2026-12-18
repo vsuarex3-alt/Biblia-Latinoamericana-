@@ -377,6 +377,23 @@
     "cita": "Jeremías 23, 5-8",
     "app": "Jeremías 23,5-8"
    },
+   "salmo": {
+    "cita": "Salmo 71",
+    "app": "Salmos 72",
+    "ver": "Salmo 72 (71)"
+   },
+   "santos": "San Malaquías de Armagh, San Nemesio de Alejandría & San Darío de Nicea",
+   "fuente": "misal.mx"
+  },
+  "2026-12-19": {
+   "evangelio": {
+    "cita": "Lucas 1, 5-25",
+    "app": "Lucas 1,5-25"
+   },
+   "primera": {
+    "cita": "Jueces 13, 2-7. 24-25",
+    "app": "Jueces 13,2-7; Jueces 13,24-25"
+   },
    "fuente": "vaticannews.va"
   }
  }
