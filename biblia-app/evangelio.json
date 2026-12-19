@@ -394,6 +394,27 @@
     "cita": "Jueces 13, 2-7. 24-25",
     "app": "Jueces 13,2-7; Jueces 13,24-25"
    },
+   "salmo": {
+    "cita": "Salmo 70",
+    "app": "Salmos 71",
+    "ver": "Salmo 71 (70)"
+   },
+   "santos": "San Anastasio I, San Urbano V & San Timoteo de Mauritania",
+   "fuente": "misal.mx"
+  },
+  "2026-12-20": {
+   "evangelio": {
+    "cita": "Lucas 1, 26-38",
+    "app": "Lucas 1,26-38"
+   },
+   "primera": {
+    "cita": "Lectura del segundo libro de Samuel 7,1-5.8b-12.14a.16",
+    "app": "Lectura del segundo libro de Samuel 7,1-5; Lectura del segundo libro de Samuel 7,8-12; Lectura del segundo libro de Samuel 7,14; Lectura del segundo libro de Samuel 7,16"
+   },
+   "segunda": {
+    "cita": "Romanos 16, 25-27",
+    "app": "Romanos 16,25-27"
+   },
    "fuente": "vaticannews.va"
   }
  }
