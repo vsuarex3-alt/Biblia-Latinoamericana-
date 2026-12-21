@@ -426,6 +426,23 @@
     "cita": "Cantar de los Cantares 2, 8-14",
     "app": "Cantar de los Cantares 2,8-14"
    },
+   "salmo": {
+    "cita": "Salmo 32",
+    "app": "Salmos 33",
+    "ver": "Salmo 33 (32)"
+   },
+   "santos": "San Pedro Canisio & San Miqueas",
+   "fuente": "misal.mx"
+  },
+  "2026-12-22": {
+   "evangelio": {
+    "cita": "Lucas 1, 46-56",
+    "app": "Lucas 1,46-56"
+   },
+   "primera": {
+    "cita": "1 Samuel 1, 24-28",
+    "app": "1 Samuel 1,24-28"
+   },
    "fuente": "vaticannews.va"
   }
  }
