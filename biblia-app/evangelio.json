@@ -482,6 +482,17 @@
     "app": "Tito 2,11-14"
    },
    "fuente": "vaticannews.va"
+  },
+  "2026-12-26": {
+   "evangelio": {
+    "cita": "Mateo 10, 17-22",
+    "app": "Mateo 10,17-22"
+   },
+   "primera": {
+    "cita": "Hechos 6, 8-10; 7, 54-60",
+    "app": "Hechos 6,8-10; Hechos 7,54-60"
+   },
+   "fuente": "vaticannews.va"
   }
  }
 }
