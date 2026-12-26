@@ -489,10 +489,16 @@
     "app": "Mateo 10,17-22"
    },
    "primera": {
-    "cita": "Hechos 6, 8-10; 7, 54-60",
-    "app": "Hechos 6,8-10; Hechos 7,54-60"
+    "cita": "Hechos de los Apóstoles 6, 8-10; 7, 54-60",
+    "app": "Hechos de los Apóstoles 6,8-10; Hechos de los Apóstoles 7,54-60"
    },
-   "fuente": "vaticannews.va"
+   "salmo": {
+    "cita": "Salmo 30",
+    "app": "Salmos 31",
+    "ver": "Salmo 31 (30)"
+   },
+   "santos": "San Esteban, San Dionisio de Roma, San Zósimo de Roma, San Teodoro de Marsella, San Arquelao & San Eutimio",
+   "fuente": "misal.mx"
   },
   "2026-12-27": {
    "evangelio": {
