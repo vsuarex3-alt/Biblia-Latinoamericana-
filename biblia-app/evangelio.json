@@ -525,6 +525,17 @@
     "app": "1 Juan 1,5-2,2"
    },
    "fuente": "vaticannews.va"
+  },
+  "2026-12-29": {
+   "evangelio": {
+    "cita": "Lucas 2, 22-35",
+    "app": "Lucas 2,22-35"
+   },
+   "primera": {
+    "cita": "1 Juan 2, 3-11",
+    "app": "1 Juan 2,3-11"
+   },
+   "fuente": "vaticannews.va"
   }
  }
 }
