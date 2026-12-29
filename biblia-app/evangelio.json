@@ -536,6 +536,17 @@
     "app": "1 Juan 2,3-11"
    },
    "fuente": "vaticannews.va"
+  },
+  "2026-12-30": {
+   "evangelio": {
+    "cita": "Lucas 2, 36-40",
+    "app": "Lucas 2,36-40"
+   },
+   "primera": {
+    "cita": "1 Juan 2, 12-17",
+    "app": "1 Juan 2,12-17"
+   },
+   "fuente": "vaticannews.va"
   }
  }
 }
