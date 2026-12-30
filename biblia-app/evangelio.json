@@ -546,6 +546,23 @@
     "cita": "1 Juan 2, 12-17",
     "app": "1 Juan 2,12-17"
    },
+   "salmo": {
+    "cita": "Salmo 95",
+    "app": "Salmos 96",
+    "ver": "Salmo 96 (95)"
+   },
+   "santos": "San Félix I, San Egwino de Evesham, San Lorenzo de Frazzanò, San Geremaro de Fly, San Liberio de Rávena, San Perpetuo de Tours, San Anisio de Tesalónica & Santa Anisia",
+   "fuente": "misal.mx"
+  },
+  "2026-12-31": {
+   "evangelio": {
+    "cita": "Juan 1, 1-18",
+    "app": "Juan 1,1-18"
+   },
+   "primera": {
+    "cita": "1 Juan 2, 18-21",
+    "app": "1 Juan 2,18-21"
+   },
    "fuente": "vaticannews.va"
   }
  }
