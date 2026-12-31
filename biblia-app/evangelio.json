@@ -563,6 +563,27 @@
     "cita": "1 Juan 2, 18-21",
     "app": "1 Juan 2,18-21"
    },
+   "salmo": {
+    "cita": "Salmo 95",
+    "app": "Salmos 96",
+    "ver": "Salmo 96 (95)"
+   },
+   "santos": "San Silvestre I, Santa Columba de Sens, San Zótico de Constantinopla, San Barbaciano de Rávena, San Mario de Lausana & Santa Mel",
+   "fuente": "misal.mx"
+  },
+  "2027-01-01": {
+   "evangelio": {
+    "cita": "Lucas 2, 16-21",
+    "app": "Lucas 2,16-21"
+   },
+   "primera": {
+    "cita": "Números 6, 22-27",
+    "app": "Números 6,22-27"
+   },
+   "segunda": {
+    "cita": "Gálatas 4, 4-7",
+    "app": "Gálatas 4,4-7"
+   },
    "fuente": "vaticannews.va"
   }
  }
