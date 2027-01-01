@@ -584,6 +584,23 @@
     "cita": "Gálatas 4, 4-7",
     "app": "Gálatas 4,4-7"
    },
+   "salmo": {
+    "cita": "Salmo 66",
+    "app": "Salmos 67",
+    "ver": "Salmo 67 (66)"
+   },
+   "santos": "San Fulgencio de Ruspe, San Odilón de Cluny, San Claro de Vienne, San Frodoberto de Troyes, San Eugendo de Condat, San Almaquio de Roma, San José María Tomasi, San Vicente María Strambi & Santa Zdislava de Lemberk",
+   "fuente": "misal.mx"
+  },
+  "2027-01-02": {
+   "evangelio": {
+    "cita": "Juan 1, 19-28",
+    "app": "Juan 1,19-28"
+   },
+   "primera": {
+    "cita": "1 Juan 2, 22-28",
+    "app": "1 Juan 2,22-28"
+   },
    "fuente": "vaticannews.va"
   }
  }
