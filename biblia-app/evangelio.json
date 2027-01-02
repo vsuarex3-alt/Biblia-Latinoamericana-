@@ -601,7 +601,13 @@
     "cita": "1 Juan 2, 22-28",
     "app": "1 Juan 2,22-28"
    },
-   "fuente": "vaticannews.va"
+   "salmo": {
+    "cita": "Salmo 97",
+    "app": "Salmos 98",
+    "ver": "Salmo 98 (97)"
+   },
+   "santos": "San Basilio Magno, San Gregorio Nacianceno, San Adalardo de Corbie, San Telesforo, San Argeo, San Narciso & San Marcelino",
+   "fuente": "misal.mx"
   }
  }
 }
